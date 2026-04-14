@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>発信受信チェッカー</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>発信受信チェッカー</h1>
+      <p class="sub">
+        投稿前に、読みやすさ・誤読リスク・受け取られ方を簡易診断します。
+      </p>
+    </header>
+
+    <section class="controls">
+      <button id="fetchBtn" class="button secondary">現在の投稿文を取得</button>
+      <button id="analyzeBtn" class="button primary">診断する</button>
+    </section>
+
+    <section>
+      <label for="inputText" class="label">投稿文</label>
+      <textarea
+        id="inputText"
+        placeholder="ここに投稿文を入力、または取得してください"
+      ></textarea>
+    </section>
+
+    <section id="result" class="panel hidden"></section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

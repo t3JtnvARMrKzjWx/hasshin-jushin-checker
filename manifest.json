@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "発信受信チェッカー",
+  "version": "0.1.0",
+  "description": "SNS投稿前に、読みやすさ・誤読リスク・受信層別の伝わり方を簡易診断します。",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "発信受信チェッカー"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
